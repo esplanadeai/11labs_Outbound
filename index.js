@@ -26,9 +26,51 @@ const fastify = Fastify();
 fastify.register(fastifyFormBody);
 fastify.register(fastifyWs);
 
+// Call rate limiter
+const rateLimiter = {
+  maxCallsPerMinute: 10,
+  callTimestamps: [],
+};
+
+function canMakeCall() {
+  const now = Date.now();
+  // Remove timestamps older than 1 minute
+  rateLimiter.callTimestamps = rateLimiter.callTimestamps.filter(t => now - t < 60000);
+  return rateLimiter.callTimestamps.length < rateLimiter.maxCallsPerMinute;
+}
+
+function recordCallAttempt() {
+  rateLimiter.callTimestamps.push(Date.now());
+}
 // Initialize Twilio client
 const twilioClient = Twilio(TWILIO_ACCOUNT_SID, TWILIO_AUTH_TOKEN);
+// Call analytics tracking
+const callAnalytics = {
+  totalCalls: 0,
+  activeCalls: 0,
+  failedCalls: 0,
+};
 
+function trackCallStart() {
+  callAnalytics.totalCalls++;
+  callAnalytics.activeCalls++;
+  console.log(`[Analytics] Call started. Active: ${callAnalytics.activeCalls}, Total: ${callAnalytics.totalCalls}`);
+}
+
+function trackCallEnd() {
+  callAnalytics.activeCalls--;
+  console.log(`[Analytics] Call ended. Active: ${callAnalytics.activeCalls}`);
+}
+
+function trackCallFailed() {
+  callAnalytics.failedCalls++;
+  console.log(`[Analytics] Call failed. Total failures: ${callAnalytics.failedCalls}`);
+}
+
+// Route to get call analytics
+fastify.get("/analytics", async (_, reply) => {
+  reply.send(callAnalytics);
+});
 const PORT = process.env.PORT || 8000;
 
 // Root route for health check
@@ -184,3 +226,4 @@ fastify.listen({ port: PORT }, (err) => {
   }
   console.log(`[Server] Listening on port ${PORT}`);
 });
+

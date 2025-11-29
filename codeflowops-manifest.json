@@ -1,0 +1,499 @@
+{
+  "version": "1.0",
+  "repository": {
+    "owner": "ClayDesk",
+    "name": "11labs_Outbound",
+    "url": "https://github.com/ClayDesk/11labs_Outbound",
+    "isPrivate": false
+  },
+  "documentation": {
+    "generatedAt": "2025-11-29T05:02:52.887Z",
+    "commitHash": "5634f50fd971ede9da81f74a00fe76b676197c81",
+    "branch": "main",
+    "totalWordCount": 8302,
+    "sectionsCount": 17,
+    "techStack": [
+      "Node.js",
+      "Fastify",
+      "WebSocket",
+      "Twilio",
+      "dotenv"
+    ]
+  },
+  "sections": [
+    {
+      "sectionNumber": 1,
+      "title": "Executive Summary",
+      "wordCount": 501,
+      "keyTopics": [
+        "project overview",
+        "business context",
+        "tech stack"
+      ],
+      "codeLinks": []
+    },
+    {
+      "sectionNumber": 2,
+      "title": "System Architecture",
+      "wordCount": 526,
+      "keyTopics": [
+        "components",
+        "data flow",
+        "deployment"
+      ],
+      "codeLinks": [
+        {
+          "id": "b16432837bf9",
+          "sectionNumber": 2,
+          "sectionTitle": "System Architecture",
+          "filePath": "index.js",
+          "startLine": 1,
+          "endLine": 19,
+          "commitHash": "5634f50fd971ede9da81f74a00fe76b676197c81",
+          "contentHash": "234501fb7a3b6362d498a313831293f9ac9da6e627f7809d602fb408e8706dbe",
+          "codeType": "function"
+        }
+      ]
+    },
+    {
+      "sectionNumber": 3,
+      "title": "Data Architecture",
+      "wordCount": 489,
+      "keyTopics": [
+        "data models",
+        "storage",
+        "validation"
+      ],
+      "codeLinks": [
+        {
+          "id": "a4510ecfced7",
+          "sectionNumber": 3,
+          "sectionTitle": "Data Architecture",
+          "filePath": "index.js",
+          "startLine": 9,
+          "endLine": 21,
+          "commitHash": "5634f50fd971ede9da81f74a00fe76b676197c81",
+          "contentHash": "bb0c3e6f84cf70714c5ec419487f27f9eb0d12813a3f875f553de9b0a7468bce",
+          "codeType": "function"
+        }
+      ]
+    },
+    {
+      "sectionNumber": 4,
+      "title": "Core Features & Workflows",
+      "wordCount": 418,
+      "keyTopics": [
+        "outbound call integration",
+        "real-time media streaming",
+        "AI-powered conversations"
+      ],
+      "codeLinks": [
+        {
+          "id": "ed5b6864e03d",
+          "sectionNumber": 4,
+          "sectionTitle": "Core Features & Workflows",
+          "filePath": "index.js",
+          "startLine": 1,
+          "endLine": 24,
+          "commitHash": "5634f50fd971ede9da81f74a00fe76b676197c81",
+          "contentHash": "81a906c74e35a54132b6af186e24f3d71d9dd31206b710809383b115ffc2eb16",
+          "codeType": "function"
+        }
+      ]
+    },
+    {
+      "sectionNumber": 5,
+      "title": "API Reference",
+      "wordCount": 410,
+      "keyTopics": [
+        "endpoints",
+        "authentication",
+        "request/response"
+      ],
+      "codeLinks": [
+        {
+          "id": "eaf3b5546066",
+          "sectionNumber": 5,
+          "sectionTitle": "API Reference",
+          "filePath": "index.js",
+          "startLine": 42,
+          "endLine": 47,
+          "commitHash": "5634f50fd971ede9da81f74a00fe76b676197c81",
+          "contentHash": "6e89d0e985905c64705f44f50e9cd7bb66b0fd7d4dd975d28342fcc2a31e864a",
+          "codeType": "function"
+        },
+        {
+          "id": "21e20e698cf8",
+          "sectionNumber": 5,
+          "sectionTitle": "API Reference",
+          "filePath": "index.js",
+          "startLine": 35,
+          "endLine": 37,
+          "commitHash": "5634f50fd971ede9da81f74a00fe76b676197c81",
+          "contentHash": "c844c9b8e27c9ecec88fbbab8f82465f5db8a64aedb86627128d62c4cccdd39d",
+          "codeType": "other"
+        }
+      ]
+    },
+    {
+      "sectionNumber": 6,
+      "title": "Security Architecture",
+      "wordCount": 426,
+      "keyTopics": [
+        "authentication",
+        "authorization",
+        "data protection"
+      ],
+      "codeLinks": [
+        {
+          "id": "921cddd4ae74",
+          "sectionNumber": 6,
+          "sectionTitle": "Security Architecture",
+          "filePath": "README.md",
+          "startLine": 37,
+          "endLine": 40,
+          "commitHash": "5634f50fd971ede9da81f74a00fe76b676197c81",
+          "contentHash": "82def319979ba7501fbbe8863ea3bba7e69497947e4522e6f6054230120df935",
+          "codeType": "other"
+        },
+        {
+          "id": "eedab9f4f1aa",
+          "sectionNumber": 6,
+          "sectionTitle": "Security Architecture",
+          "filePath": "index.js",
+          "startLine": 6,
+          "endLine": 8,
+          "commitHash": "5634f50fd971ede9da81f74a00fe76b676197c81",
+          "contentHash": "6dacfaea7d9fe806d02de6e702aba7a2b9892e1394509c05fa0593f84022dcfb",
+          "codeType": "other"
+        },
+        {
+          "id": "6ca24f23fb1c",
+          "sectionNumber": 6,
+          "sectionTitle": "Security Architecture",
+          "filePath": "index.js",
+          "startLine": 19,
+          "endLine": 22,
+          "commitHash": "5634f50fd971ede9da81f74a00fe76b676197c81",
+          "contentHash": "13e1f533dd0c7963508cebeef35d7167883a77555941f267b29cbf8d25f7511a",
+          "codeType": "other"
+        }
+      ]
+    },
+    {
+      "sectionNumber": 7,
+      "title": "DevOps & Deployment",
+      "wordCount": 498,
+      "keyTopics": [
+        "CI/CD",
+        "environments",
+        "containers"
+      ],
+      "codeLinks": [
+        {
+          "id": "0ba4a4fc8c7d",
+          "sectionNumber": 7,
+          "sectionTitle": "DevOps & Deployment",
+          "filePath": "index.js",
+          "startLine": 3,
+          "endLine": 19,
+          "commitHash": "5634f50fd971ede9da81f74a00fe76b676197c81",
+          "contentHash": "09429d7e653312576bc5f7b8aff4760db4574138b53fa2b6e24d791e3a922aad",
+          "codeType": "function"
+        }
+      ]
+    },
+    {
+      "sectionNumber": 8,
+      "title": "Reliability & Performance",
+      "wordCount": 475,
+      "keyTopics": [
+        "error handling",
+        "monitoring",
+        "scaling"
+      ],
+      "codeLinks": [
+        {
+          "id": "c2d838e8d7d2",
+          "sectionNumber": 8,
+          "sectionTitle": "Reliability & Performance",
+          "filePath": "index.js",
+          "startLine": 19,
+          "endLine": 22,
+          "commitHash": "5634f50fd971ede9da81f74a00fe76b676197c81",
+          "contentHash": "13e1f533dd0c7963508cebeef35d7167883a77555941f267b29cbf8d25f7511a",
+          "codeType": "other"
+        },
+        {
+          "id": "1b9c7b8c46a5",
+          "sectionNumber": 8,
+          "sectionTitle": "Reliability & Performance",
+          "filePath": "index.js",
+          "startLine": 35,
+          "endLine": 37,
+          "commitHash": "5634f50fd971ede9da81f74a00fe76b676197c81",
+          "contentHash": "c844c9b8e27c9ecec88fbbab8f82465f5db8a64aedb86627128d62c4cccdd39d",
+          "codeType": "other"
+        }
+      ]
+    },
+    {
+      "sectionNumber": 9,
+      "title": "Threat Modeling & Security Analysis",
+      "wordCount": 539,
+      "keyTopics": [
+        "STRIDE",
+        "attack surface",
+        "risk assessment"
+      ],
+      "codeLinks": [
+        {
+          "id": "d4c1d304ce98",
+          "sectionNumber": 9,
+          "sectionTitle": "Threat Modeling & Security Analysis",
+          "filePath": "index.js",
+          "startLine": 1,
+          "endLine": 13,
+          "commitHash": "5634f50fd971ede9da81f74a00fe76b676197c81",
+          "contentHash": "67f0a39f44dcc132e455e79a13773303385a714fb05a251be3e85d86136a9d6a",
+          "codeType": "function"
+        }
+      ]
+    },
+    {
+      "sectionNumber": 10,
+      "title": "Compliance & Regulatory",
+      "wordCount": 474,
+      "keyTopics": [
+        "HIPAA",
+        "GDPR",
+        "PCI-DSS",
+        "SOC2",
+        "audit requirements"
+      ],
+      "codeLinks": []
+    },
+    {
+      "sectionNumber": 11,
+      "title": "Non-Functional Requirements (NFR) Matrix",
+      "wordCount": 551,
+      "keyTopics": [
+        "availability",
+        "scalability",
+        "performance targets"
+      ],
+      "codeLinks": []
+    },
+    {
+      "sectionNumber": 12,
+      "title": "SLO/SLA/SLI Definitions",
+      "wordCount": 501,
+      "keyTopics": [
+        "service level objectives",
+        "agreements",
+        "indicators",
+        "error budgets"
+      ],
+      "codeLinks": []
+    },
+    {
+      "sectionNumber": 13,
+      "title": "Observability & Monitoring",
+      "wordCount": 516,
+      "keyTopics": [
+        "logging",
+        "metrics",
+        "tracing",
+        "alerting",
+        "dashboards"
+      ],
+      "codeLinks": []
+    },
+    {
+      "sectionNumber": 14,
+      "title": "Infrastructure as Code (IaC)",
+      "wordCount": 497,
+      "keyTopics": [
+        "terraform",
+        "kubernetes",
+        "docker",
+        "configuration management"
+      ],
+      "codeLinks": []
+    },
+    {
+      "sectionNumber": 15,
+      "title": "Disaster Recovery & Business Continuity",
+      "wordCount": 528,
+      "keyTopics": [
+        "RTO",
+        "RPO",
+        "backup",
+        "failover",
+        "recovery"
+      ],
+      "codeLinks": []
+    },
+    {
+      "sectionNumber": 16,
+      "title": "Versioning & Release Management",
+      "wordCount": 485,
+      "keyTopics": [
+        "semantic versioning",
+        "branching",
+        "release process",
+        "rollback"
+      ],
+      "codeLinks": []
+    },
+    {
+      "sectionNumber": 17,
+      "title": "Future Roadmap",
+      "wordCount": 468,
+      "keyTopics": [
+        "limitations",
+        "improvements",
+        "suggestions"
+      ],
+      "codeLinks": []
+    }
+  ],
+  "allCodeLinks": [
+    {
+      "id": "b16432837bf9",
+      "sectionNumber": 2,
+      "sectionTitle": "System Architecture",
+      "filePath": "index.js",
+      "startLine": 1,
+      "endLine": 19,
+      "commitHash": "5634f50fd971ede9da81f74a00fe76b676197c81",
+      "contentHash": "234501fb7a3b6362d498a313831293f9ac9da6e627f7809d602fb408e8706dbe",
+      "codeType": "function"
+    },
+    {
+      "id": "a4510ecfced7",
+      "sectionNumber": 3,
+      "sectionTitle": "Data Architecture",
+      "filePath": "index.js",
+      "startLine": 9,
+      "endLine": 21,
+      "commitHash": "5634f50fd971ede9da81f74a00fe76b676197c81",
+      "contentHash": "bb0c3e6f84cf70714c5ec419487f27f9eb0d12813a3f875f553de9b0a7468bce",
+      "codeType": "function"
+    },
+    {
+      "id": "ed5b6864e03d",
+      "sectionNumber": 4,
+      "sectionTitle": "Core Features & Workflows",
+      "filePath": "index.js",
+      "startLine": 1,
+      "endLine": 24,
+      "commitHash": "5634f50fd971ede9da81f74a00fe76b676197c81",
+      "contentHash": "81a906c74e35a54132b6af186e24f3d71d9dd31206b710809383b115ffc2eb16",
+      "codeType": "function"
+    },
+    {
+      "id": "eaf3b5546066",
+      "sectionNumber": 5,
+      "sectionTitle": "API Reference",
+      "filePath": "index.js",
+      "startLine": 42,
+      "endLine": 47,
+      "commitHash": "5634f50fd971ede9da81f74a00fe76b676197c81",
+      "contentHash": "6e89d0e985905c64705f44f50e9cd7bb66b0fd7d4dd975d28342fcc2a31e864a",
+      "codeType": "function"
+    },
+    {
+      "id": "21e20e698cf8",
+      "sectionNumber": 5,
+      "sectionTitle": "API Reference",
+      "filePath": "index.js",
+      "startLine": 35,
+      "endLine": 37,
+      "commitHash": "5634f50fd971ede9da81f74a00fe76b676197c81",
+      "contentHash": "c844c9b8e27c9ecec88fbbab8f82465f5db8a64aedb86627128d62c4cccdd39d",
+      "codeType": "other"
+    },
+    {
+      "id": "921cddd4ae74",
+      "sectionNumber": 6,
+      "sectionTitle": "Security Architecture",
+      "filePath": "README.md",
+      "startLine": 37,
+      "endLine": 40,
+      "commitHash": "5634f50fd971ede9da81f74a00fe76b676197c81",
+      "contentHash": "82def319979ba7501fbbe8863ea3bba7e69497947e4522e6f6054230120df935",
+      "codeType": "other"
+    },
+    {
+      "id": "eedab9f4f1aa",
+      "sectionNumber": 6,
+      "sectionTitle": "Security Architecture",
+      "filePath": "index.js",
+      "startLine": 6,
+      "endLine": 8,
+      "commitHash": "5634f50fd971ede9da81f74a00fe76b676197c81",
+      "contentHash": "6dacfaea7d9fe806d02de6e702aba7a2b9892e1394509c05fa0593f84022dcfb",
+      "codeType": "other"
+    },
+    {
+      "id": "6ca24f23fb1c",
+      "sectionNumber": 6,
+      "sectionTitle": "Security Architecture",
+      "filePath": "index.js",
+      "startLine": 19,
+      "endLine": 22,
+      "commitHash": "5634f50fd971ede9da81f74a00fe76b676197c81",
+      "contentHash": "13e1f533dd0c7963508cebeef35d7167883a77555941f267b29cbf8d25f7511a",
+      "codeType": "other"
+    },
+    {
+      "id": "0ba4a4fc8c7d",
+      "sectionNumber": 7,
+      "sectionTitle": "DevOps & Deployment",
+      "filePath": "index.js",
+      "startLine": 3,
+      "endLine": 19,
+      "commitHash": "5634f50fd971ede9da81f74a00fe76b676197c81",
+      "contentHash": "09429d7e653312576bc5f7b8aff4760db4574138b53fa2b6e24d791e3a922aad",
+      "codeType": "function"
+    },
+    {
+      "id": "c2d838e8d7d2",
+      "sectionNumber": 8,
+      "sectionTitle": "Reliability & Performance",
+      "filePath": "index.js",
+      "startLine": 19,
+      "endLine": 22,
+      "commitHash": "5634f50fd971ede9da81f74a00fe76b676197c81",
+      "contentHash": "13e1f533dd0c7963508cebeef35d7167883a77555941f267b29cbf8d25f7511a",
+      "codeType": "other"
+    },
+    {
+      "id": "1b9c7b8c46a5",
+      "sectionNumber": 8,
+      "sectionTitle": "Reliability & Performance",
+      "filePath": "index.js",
+      "startLine": 35,
+      "endLine": 37,
+      "commitHash": "5634f50fd971ede9da81f74a00fe76b676197c81",
+      "contentHash": "c844c9b8e27c9ecec88fbbab8f82465f5db8a64aedb86627128d62c4cccdd39d",
+      "codeType": "other"
+    },
+    {
+      "id": "d4c1d304ce98",
+      "sectionNumber": 9,
+      "sectionTitle": "Threat Modeling & Security Analysis",
+      "filePath": "index.js",
+      "startLine": 1,
+      "endLine": 13,
+      "commitHash": "5634f50fd971ede9da81f74a00fe76b676197c81",
+      "contentHash": "67f0a39f44dcc132e455e79a13773303385a714fb05a251be3e85d86136a9d6a",
+      "codeType": "function"
+    }
+  ],
+  "checksum": {
+    "manifestHash": "b2adbabff7f43f7c02758eb4641f24133b945e4f00e5a629929efbd4a53209a5",
+    "combinedCodeHash": "21f952a2278e09dd856761e80f7506ee44bfd0c9da977aef305512a14b7be69c"
+  }
+}
